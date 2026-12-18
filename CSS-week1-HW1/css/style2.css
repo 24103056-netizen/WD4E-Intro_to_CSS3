@@ -1,46 +1,55 @@
 
+/* General styling */
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
-    margin: 0;
-    padding: 0;
+    font-family: Arial, sans-serif;
+    margin: 2%;
+    padding: 1%;
 }
 
-header {
-    background-color: #1e3a5f;
-    color: white;
-    padding: 20px;
-}
-
+/* Navigation styling */
 nav {
-    background-color: #dbeafe;
-    padding: 15px;
+    display: inline-block;
+    width: 80%;
 }
 
-main {
-    background-color: #f4f7fb;
-    font-size: 18px;
-    padding: 20px;
+/* Images inside navigation */
+nav img {
+    width: 10%;
 }
 
-footer {
-    background-color: #1e3a5f;
-    color: white;
-    padding: 15px;
-}
-
+/* Comment out the existing li styling */
+/*
 li {
     display: inline-block;
-    width: 150px;
-    padding: 10px;
+    margin: 10px;
+    padding: 5px;
+}
+*/
+
+/* Grid layout */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: space-around;
+    align-items: center;
+    row-gap: 20px;
 }
 
-h1 {
-    text-align: center;
-    font-family: Georgia, serif;
-    color: #1e3a5f;
+/* Images inside grid only */
+.grid img {
+    width: 100%;
 }
 
-p {
-    line-height: 1.6;
+/* Flex layout */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
 }
+
+/* Skip to Main Content */
+a:focus {
+    outline: 2px solid black;
+}
+
+
